@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Privacy Policy — Sumi Mahjong (禅艺麻将)</title>
+  <meta name="description" content="Sumi Mahjong iOS app privacy policy. The app collects no personal data, contacts no external server by default, and stores everything on-device.">
+  <link rel="stylesheet" href="./styles.css">
+  <link rel="icon" type="image/png" sizes="32x32" href="./icons/app-icon-32.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="./icons/app-icon-180.png">
+</head>
+<body>
+
+<nav class="nav">
+  <div class="nav-inner">
+    <a href="./" class="nav-brand">
+      <img src="./icons/app-icon-64.png" alt="Sumi Mahjong">
+      <span><span class="name-cn">禅艺麻将</span><span class="name-en">Sumi Mahjong</span></span>
+    </a>
+  </div>
+</nav>
+
+<div class="legal-page">
+  <a href="./" class="back-link">← Back to home</a>
+  <h1>Privacy Policy</h1>
+  <p class="updated">Last updated: May 18, 2026</p>
+
+  <p>Sumi Mahjong (禅艺麻将) — hereafter "the App" or "we" — is
+  A quiet iPhone tile-matching game with hand-tuned sumi ink mahjong tiles, no ad SDK, no account, and no third-party tracking. Play offline, unlock themes once, and keep the rules unchanged.. This policy describes how the App handles your
+  data and addresses every disclosure required by Apple's
+  <a href="https://developer.apple.com/app-store/app-privacy-details/">App
+  Privacy Details</a> ("Privacy Nutrition Labels") framework.</p>
+
+  <h2>The short version</h2>
+  <ul>
+    <li><strong>The App collects nothing.</strong> No personal identifiers,
+        no user content, no usage data, no diagnostics, no financial data.</li>
+    <li><strong>The App contacts no external server by default.</strong>
+        No analytics SDKs, no third-party trackers, no ad networks.
+        (The only network traffic is Apple's own StoreKit verification of
+        in-app purchases, when you make one.)</li>
+    <li><strong>Everything stays on your device.</strong> Local saves, best times, settings, sound preferences, haptic preferences, and theme choices live inside the App sandbox.</li>
+  </ul>
+
+  <h2>Mapping to Apple's "App Privacy Details"</h2>
+  <p>The following matches the questionnaire we filed with App Store
+  Connect:</p>
+  <table>
+    <tr><th>Category</th><th>Collected?</th><th>Use</th></tr>
+    <tr><td>Contact Info (email, phone, name, address)</td><td>No</td><td>—</td></tr>
+    <tr><td>Health &amp; Fitness</td><td>No</td><td>—</td></tr>
+    <tr><td>Financial Info</td><td>No</td><td>—</td></tr>
+    <tr><td>Location</td><td>No</td><td>—</td></tr>
+    <tr><td>Sensitive Info</td><td>No</td><td>—</td></tr>
+    <tr><td>Contacts</td><td>No</td><td>—</td></tr>
+    <tr><td>User Content</td><td>No</td><td>—</td></tr>
+    <tr><td>Browsing / Search History</td><td>No</td><td>—</td></tr>
+    <tr><td>Identifiers (user / device / advertising ID)</td><td>No</td><td>—</td></tr>
+    <tr><td>Purchases</td><td>No (handled by Apple StoreKit)</td><td>—</td></tr>
+    <tr><td>Usage Data / Product Interaction</td><td>No</td><td>—</td></tr>
+    <tr><td>Diagnostics</td><td>No</td><td>—</td></tr>
+  </table>
+  <p>Result: the App's privacy label on the App Store reads
+  <strong>"Data Not Collected"</strong>.</p>
+
+  <h2>What the App stores on your device</h2>
+  <p>The following items live inside the App's sandbox (the
+  <code>Documents/</code> and <code>Library/</code> directories provided by
+  iOS) and are accessible only to you. None of it leaves your device unless
+  you explicitly export or share via the iOS share sheet.</p>
+  <table>
+    <tr><th>Item</th><th>Storage</th></tr>
+    <tr><td>Game saves</td><td>SwiftData local database</td></tr>
+    <tr><td>Best times and completion records</td><td>SwiftData local database</td></tr>
+    <tr><td>Theme unlock and purchase entitlement state</td><td>Apple StoreKit transaction record and local SwiftData cache</td></tr>
+    <tr><td>Settings and preferences</td><td>UserDefaults and SwiftData local database</td></tr>
+    <tr><td>In-app purchase entitlement</td><td>Apple StoreKit transaction record</td></tr>
+  </table>
+
+  <h2>System permissions</h2>
+  <table>
+    <tr><th>Permission</th><th>Requested?</th><th>Why</th></tr>
+    <tr><td>Camera / Microphone / Location</td><td>No</td><td>—</td></tr>
+    <tr><td>Contacts / Calendar / Reminders</td><td>No</td><td>—</td></tr>
+    <tr><td>Photo Library</td><td>No</td><td>—</td></tr>
+    <tr><td>Local Network / Bluetooth</td><td>No</td><td>—</td></tr>
+    <tr><td>Notifications</td><td>No</td><td>—</td></tr>
+    <tr><td>Files picker for save import/export</td><td>Only when you explicitly export or import a save file</td><td>iOS shows the standard file exporter/importer so you can save or restore a local game snapshot. The App receives only the file you choose.</td></tr>
+  </table>
+
+  <h2>Third-party services and SDKs</h2>
+  <p>The App <strong>integrates no third-party</strong> analytics,
+  advertising, crash-reporting, authentication, or social-login SDK.
+  None of the following are present in the binary:</p>
+  <ul>
+    <li>Firebase / Google Analytics / Google AdMob</li>
+    <li>Mixpanel / Amplitude / PostHog / Segment</li>
+    <li>Sentry / Bugsnag / Crashlytics</li>
+    <li>RevenueCat / Adapty (we use Apple StoreKit 2 directly)</li>
+    <li>Facebook / TikTok / AppLovin / Unity Ads / any ad network</li>
+    <li>OneSignal / Pusher / Airship / any push-notification SDK</li>
+  </ul>
+  <p>The App depends only on Apple system frameworks: SwiftUI, UIKit, SwiftData, Foundation, StoreKit 2, AVFoundation, UniformTypeIdentifiers.</p>
+
+  <h2>In-app purchases</h2>
+  <p>The App offers optional in-app purchases through Apple StoreKit 2: one-time non-consumable theme unlocks, a one-time all-theme unlock, and optional monthly/yearly support subscriptions. We verify purchases on-device and do not use third-party purchase aggregators.</p>
+
+  <h2>Children's privacy</h2>
+  <p>Sumi Mahjong is not directed to children under 13 and we do not
+  collect any information from children (we do not collect any information
+  from anyone). The App contains no advertising, no in-app social features,
+  and no chat.</p>
+
+  <h2>California (CCPA / CPRA), EU (GDPR), China (PIPL)</h2>
+  <p>Because the App <strong>collects no personal information at all</strong>,
+  the substantive obligations these regulations impose on a "personal
+  information processor" — purpose disclosure, consent capture,
+  portability, deletion requests, cross-border-transfer registration — do
+  not arise within this App. If you reside in one of these jurisdictions
+  and still wish to exercise an information or complaint right, please
+  contact us using the address below.</p>
+
+  <h2>Changes to this policy</h2>
+  <p>If this policy ever changes (e.g. if any form of data collection is
+  introduced in the future), we will: (1) update the "Last updated" date
+  at the top of this page; (2) preserve the full change history in the
+  GitHub commit log of <code>privacy.html</code>; and (3) display a
+  prominent in-app notice asking you to re-consent.</p>
+
+  <h2>Contact</h2>
+  <ul>
+    <li>Email: <a href="mailto:zikedece@proton.me">zikedece@proton.me</a></li>
+    <li>GitHub Issues: <a href="https://github.com/hooosberg/Sumi-Mahjong/issues">hooosberg/Sumi-Mahjong/issues</a></li>
+  </ul>
+
+  <hr style="margin:40px 0;border:none;border-top:1px solid var(--line)">
+  <p style="font-size:14px;color:var(--muted)">This English text is the
+  authoritative version of the Sumi Mahjong privacy policy.
+  Translations may be provided in the future for convenience but, where
+  they differ, the English text controls.</p>
+</div>
+
+</body>
+</html>
