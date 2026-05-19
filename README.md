@@ -37,7 +37,7 @@
 
 **Sumi Mahjong (禅艺麻将)** is a Mahjong Solitaire / tile-match game for people who want a clean board, clear rules, and no pressure mechanics. Tap two matching tiles that can be connected by a path with no more than two turns. Clear the board. Start another round when you want.
 
-The app is intentionally small in the places modern mobile games often get loud: no splash ad, no login, no daily energy, no league ladder, no forced subscription. The free Ink Wash theme is complete; Dunhuang and future themes can be unlocked as optional art packs.
+The app is intentionally small in the places modern mobile games often get loud: no splash ad, no login, no daily energy, no league ladder, and no subscription. The free Ink Wash theme is complete; premium visual themes are covered by one optional all-theme unlock.
 
 ---
 
@@ -56,7 +56,7 @@ The app is intentionally small in the places modern mobile games often get loud:
 - **Classic tile-match solitaire** — match identical tiles when a path with no more than two turns connects them.
 - **Offline play** — the app works without an account and makes no network request during normal play.
 - **No ad SDK** — no AdMob, Unity Ads, AppLovin, interstitials, or watch-an-ad-to-continue flow.
-- **Theme unlocks** — Ink Wash is free; Dunhuang and future themes are optional unlocks. A $2.99 all-theme purchase unlocks current and future themes.
+- **Theme unlocks** — Ink Wash is free. A $2.99 all-theme non-consumable purchase unlocks current and future premium visual themes.
 - **Simple assistance** — undo, hint, and shuffle are available without turning the game into a reward loop.
 - **Twelve UI languages** — Arabic, German, English, Spanish, French, Italian, Japanese, Korean, Brazilian Portuguese, Russian, Simplified Chinese, and Traditional Chinese.
 
@@ -125,7 +125,7 @@ Default output renders Simplified Chinese into `resources/app-store-creatives/fi
 
 ## Tech notes
 
-Built in Swift 5 / SwiftUI / SwiftData on iOS 17+. StoreKit 2 handles optional non-consumable unlocks and support subscriptions directly through Apple. The game uses local persistence for board state, best times, settings, sound preferences, and theme selection.
+Built in Swift 5 / SwiftUI / SwiftData on iOS 17+. StoreKit 2 handles the optional non-consumable all-theme unlock directly through Apple. The game uses local persistence for board state, best times, settings, sound preferences, and theme selection.
 
 There is no server, no analytics pipeline, and no advertising dependency.
 
