@@ -19,7 +19,7 @@
 <p align="center">
   <img src="https://img.shields.io/badge/platform-iOS%2017+-444.svg" alt="iOS 17+">
   <img src="https://img.shields.io/badge/device-iPhone-555.svg" alt="iPhone">
-  <img src="https://img.shields.io/badge/status-Coming%20Soon-orange.svg" alt="Coming Soon">
+  <img src="https://img.shields.io/badge/status-Available%20on%20App%20Store-43a047.svg" alt="Available on the App Store">
   <br>
   <img src="https://img.shields.io/badge/UI%20languages-12-43a047.svg" alt="12 UI languages">
   <img src="https://img.shields.io/badge/privacy-Data%20Not%20Collected-2e7d32.svg" alt="Data Not Collected">
